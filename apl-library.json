@@ -1,20 +1,20 @@
 {
-  "name": "hsnf",
-  "package": "hsnf",
-  "version": "1.0.0",
-  "title": "مكتبة hsnf — مكتبة docs للغة APL للغة APL",
-  "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
-  "entry": "hsnf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hsnf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hsnf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hsnf"
+ "name": "hsnf",
+ "package": "hsnf",
+ "version": "1.0.0",
+ "title": "مكتبة hsnf للغة APL",
+ "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
+ "entry": "hsnf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hsnf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hsnf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hsnf"
 }
